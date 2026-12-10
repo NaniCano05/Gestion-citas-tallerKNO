@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="KNO">
+  <rect width="64" height="64" rx="12" fill="#111827" />
+  <text
+    x="32"
+    y="42"
+    text-anchor="middle"
+    fill="#ffffff"
+    font-family="Arial, sans-serif"
+    font-size="25"
+    font-weight="800"
+    letter-spacing="-1"
+  >
+    KNO
+  </text>
+  <path d="M15 51h34" fill="none" stroke="#b85d38" stroke-linecap="round" stroke-width="4" />
+</svg>
