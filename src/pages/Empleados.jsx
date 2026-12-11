@@ -36,6 +36,7 @@ export default function Empleados() {
     items: usuarios,
     cargando: cargandoUsuarios,
     error: errorUsuarios,
+    recargar: recargarUsuarios,
   } = useApiList(esAdmin ? listarUsuariosEmpleado : listarUsuariosEmpleadoVacio);
   const {
     register,
@@ -83,6 +84,7 @@ export default function Empleados() {
       setExito("Empleado creado correctamente.");
       reset();
       recargar();
+      recargarUsuarios();
     } catch (errorCreacion) {
       setErrorApi(obtenerMensajeError(errorCreacion));
     }
@@ -135,7 +137,11 @@ export default function Empleados() {
                 <p className="rounded-lg bg-amber-50 p-3 text-amber-900 md:col-span-2">
                   No hay cuentas activas con rol Empleado disponibles para asociar. Primero debe
                   existir una cuenta de empleado sin ficha laboral; el registro público solo crea
-                  cuentas de clientes.
+                  cuentas de clientes. Para preparar las cuentas locales de demostración, ejecuta
+                  <code className="mx-1 rounded bg-amber-100 px-1">
+                    node scripts/preparar-cuentas-empleado.mjs
+                  </code>
+                  desde la raíz del proyecto y vuelve a cargar esta página.
                 </p>
               )}
               <div>
@@ -152,7 +158,7 @@ export default function Empleados() {
                   <option value="">Selecciona una cuenta activa sin ficha</option>
                   {usuariosDisponibles.map((item) => (
                     <option key={item.id} value={item.id}>
-                      {item.nombre} {item.primerApellido} · {item.correo}
+                      ID {item.id} · {item.nombre} {item.primerApellido} · {item.correo}
                     </option>
                   ))}
                 </select>

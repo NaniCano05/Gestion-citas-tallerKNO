@@ -52,6 +52,11 @@ const empleadosIniciales = [
     { nombre: "Cambio de aceite de transmisión automática", precioBase: 45000, duracionMinutos: 120 },
     { nombre: "Reparación de transmisión automática", precioBase: 150000, duracionMinutos: 300 },
   ] },
+  { codigo: "006", nombre: "Damaris", apellidos: "Solano Alfaro", especialidad: "Transmisiones automáticas", servicios: [
+    { nombre: "Cambio de bujías (juego de 4)", precioBase: 35000, duracionMinutos: 90 },
+    { nombre: "Cambio de refrigerante (coolant)", precioBase: 22000, duracionMinutos: 60 },
+    { nombre: "Cambio de kit de distribución (faja)", precioBase: 125000, duracionMinutos: 240 },
+  ] },
 ];
 
 const adicionalesIniciales = [
